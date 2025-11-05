@@ -123,7 +123,15 @@
     </Link>
   </ItemDefinitionGroup>
   <ItemGroup>
-    <ClCompile Include="codesource.cpp" />
+    <ClCompile Include="principal_Sonko_Amel_Baro.cpp" />
+    <ClCompile Include="delai.cpp" />
+    <ClCompile Include="fonctions_Sonko_Amel_Baro.cpp" />
+    <ClCompile Include="portUSBmicro.cpp" />
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="declarations_Sonko_Amel_Baro.h" />
+    <ClInclude Include="delai.h" />
+    <ClInclude Include="portUSBmicro.h" />
   </ItemGroup>
   <Import Project="$(VCTargetsPath)\Microsoft.Cpp.targets" />
   <ImportGroup Label="ExtensionTargets">
